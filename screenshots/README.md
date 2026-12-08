@@ -1,21 +1,21 @@
 # Screenshots
 
-### підсумок тестів
+### Automated Test Suite Summary (`python -m pytest -q`)
 
-![підсумок тестів](01_tests.png)
+![Automated test suite output: 6 pytest checks passing](01_tests.png)
 
-### після дії: результат на екрані
+### Streamlit Cockpit: Custom Ad Set Simulation & Guardrail Evaluation
 
-![після дії: результат на екрані](02_dash1_action.png)
+![Streamlit cockpit after evaluating custom ad set ADS-CUSTOM-901 as SCALE_WINNER via the sidebar simulation form](02_dash1_action.png)
 
-### дашборд: перший екран
+### Streamlit Cockpit: Portfolio KPIs & Guardrail Evaluation Table
 
-![дашборд: перший екран](02_dash1_overview.png)
+![Streamlit cockpit overview showing daily budget KPIs, stop-loss/scaling counts, and 5 evaluated ad sets](02_dash1_overview.png)
 
-### дашборд: уся сторінка
+### Streamlit Cockpit: Full-Page Layout (Sidebar Controls & Evaluation Table)
 
-![дашборд: уся сторінка](02_dash1_overview_full.png)
+![Full-page Streamlit cockpit view displaying all sidebar simulation inputs and guardrail evaluation rows](02_dash1_overview_full.png)
 
-### довідка CLI
+### CLI Help & Available Options (`--help`)
 
-![довідка CLI](04_cli_1.png)
+![CLI help output listing --db, --demo, --out-csv, and --out-json options](04_cli_1.png)
